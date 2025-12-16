@@ -12,7 +12,7 @@ I will try to answer reasonable questions as soon as I can get to them. After I 
 
 If you would like to create your own AMA repository:
 
-- Click `Fork` at the top of this page.
+- Click [Fork][fork] at the top of this page.
 - Edit the [README.md](./README.md) file to fit your needs.
 - Enable issues on your repository in your fork's `Settings` page.
 
@@ -24,6 +24,7 @@ If you have some quick and easy questions, do contact me on one of the following
 - [Mastodon][mastodon]
 
 [bluesky]: https://bsky.app/profile/sheeeng.bsky.social
+[fork]: https://github.com/sheeeng/ama/fork
 [holman-ama]: https://github.com/holman/ama
-[sheeeng]: https://github.com/sheeeng
 [mastodon]: https://hachyderm.io/@leonard
+[sheeeng]: https://github.com/sheeeng
